@@ -1,5 +1,5 @@
-- 👋 Hi, I’m @thisisselva18
-- 👀 I like Music and Filmmaking, and I'm currently exploring various domains of tech :D
+- 👋 Hey there, this is Selva!
+- 👀 Creative direction, marketing and branding are my interests; planning to make fun stuff.
 - 📫 How to reach me: thisisselva18@gmail.com
 - ⚡ Fun fact: Dolphins get high too.
 
