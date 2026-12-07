@@ -1,5 +1,5 @@
 - 👋 Hey there, this is Selva!
-- 👀 Creative direction, marketing and branding are my interests; planning to make fun stuff.
+- 👀 Creative direction, marketing and branding are my interests; planning to build fun stuff.
 - 📫 How to reach me: thisisselva18@gmail.com
 - ⚡ Fun fact: Dolphins get high too.
 
